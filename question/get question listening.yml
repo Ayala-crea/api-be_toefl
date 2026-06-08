@@ -1,0 +1,15 @@
+info:
+  name: get question listening
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://localhost:8081/api/v1/questions/listening
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

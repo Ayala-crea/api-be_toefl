@@ -1,0 +1,7 @@
+info:
+  name: analytic score student
+  type: folder
+  seq: 5
+
+request:
+  auth: inherit

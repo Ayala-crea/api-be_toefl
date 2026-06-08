@@ -1,0 +1,18 @@
+info:
+  name: cek teks jawaban
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/api/v1/ml/predict
+  body:
+    type: json
+    data: '{"text":"Contoh teks untuk prediksi"}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

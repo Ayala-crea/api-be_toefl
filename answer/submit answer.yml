@@ -1,0 +1,125 @@
+info:
+  name: submit answer
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/api/v1/answers/submit
+  body:
+    type: json
+    data: |-
+      {
+        "student_id": "STUD001",
+        "answers": [
+          {
+            "question_id": "LIST_001",
+            "section": "listening",
+            "selected_answer": "A"
+          },
+          {
+            "question_id": "LIST_002",
+            "section": "listening",
+            "selected_answer": "A"
+          },
+          {
+            "question_id": "LIST_003",
+            "section": "listening",
+            "selected_answer": "B"
+          },
+          {
+            "question_id": "LIST_004",
+            "section": "listening",
+            "selected_answer": "C"
+          },
+          {
+            "question_id": "LIST_005",
+            "section": "listening",
+            "selected_answer": "B"
+          },
+          {
+            "question_id": "LIST_006",
+            "section": "listening",
+            "selected_answer": "B"
+          },
+          {
+            "question_id": "LIST_007",
+            "section": "listening",
+            "selected_answer": "D"
+          },
+          {
+            "question_id": "LIST_008",
+            "section": "listening",
+            "selected_answer": "B"
+          },
+
+          {
+            "question_id": "READ_001",
+            "section": "reading",
+            "selected_answer": "B"
+          },
+          {
+            "question_id": "READ_002",
+            "section": "reading",
+            "selected_answer": "A"
+          },
+          {
+            "question_id": "READ_003",
+            "section": "reading",
+            "selected_answer": "C"
+          },
+          {
+            "question_id": "READ_004",
+            "section": "reading",
+            "selected_answer": "B"
+          },
+          {
+            "question_id": "READ_005",
+            "section": "reading",
+            "selected_answer": "C"
+          },
+          {
+            "question_id": "READ_006",
+            "section": "reading",
+            "selected_answer": "B"
+          },
+
+          {
+            "question_id": "STR_001",
+            "section": "structure",
+            "selected_answer": "A"
+          },
+          {
+            "question_id": "STR_002",
+            "section": "structure",
+            "selected_answer": "B"
+          },
+          {
+            "question_id": "STR_003",
+            "section": "structure",
+            "selected_answer": "A"
+          },
+          {
+            "question_id": "STR_004",
+            "section": "structure",
+            "selected_answer": "B"
+          },
+          {
+            "question_id": "STR_005",
+            "section": "structure",
+            "selected_answer": "C"
+          },
+          {
+            "question_id": "STR_006",
+            "section": "structure",
+            "selected_answer": "A"
+          }
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
